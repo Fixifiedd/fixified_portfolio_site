@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fixified</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <nav class="nav">
+                <div class="logo-container">
+                    <div class="logo">FIXIFIED</div>
+                    <div class="logo-weapon">
+                        <img src="logo-spider-web.png" alt="Паутина" class="logo-weapon-img">
+                    </div>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Главная</a></li>
+                    <li><a href="#skills" class="nav-link">Навыки</a></li>
+                    <li><a href="#projects" class="nav-link">Проекты</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section id="home" class="section hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Добро пожаловать!</h1>
+                <p class="hero-subtitle">Добро пожаловать на сайт Fixified</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">Мои проекты</a>
+                </div>
+            </div>
+            <div class="hero-glow"></div>
+            <div class="spider-web">
+                <img src="background-spider-web.png" alt="Паутина на фоне" class="spider-web-img">
+            </div>
+        </section>
+
+        <section id="skills" class="section skills">
+            <div class="section-header">
+                <h2 class="section-title">Навыки</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Backend</h3>
+                    <div class="skill-item">
+                        <span class="skill-name">Python</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="95"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">JavaScript</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Java</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">C++</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Kotlin</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="40"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">C#</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="75"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Frontend</h3>
+                    <div class="skill-item">
+                        <span class="skill-name">HTML/CSS</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="95"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Tools & Databases</h3>
+                    <div class="skill-item">
+                        <span class="skill-name">Git</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="92"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">PHPMyAdmin</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">MySQL Server</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="90"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section projects">
+            <div class="section-header">
+                <h2 class="section-title">Проекты</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-project="fixifiedpotvis">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg width="64" height="64" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M21 16.5c0 .38-.21.71-.53.88l-7.9 4.44c-.16.12-.36.18-.57.18-.21 0-.41-.06-.57-.18l-7.9-4.44A.991.991 0 0 1 3 16.5v-9c0-.38.21-.71.53-.88l7.9-4.44c.16-.12.36-.18.57-.18.21 0 .41.06.57.18l7.9 4.44c.32.17.53.5.53.88v9M12 4.15L6.04 7.5 12 10.85l5.96-3.35L12 4.15M5 15.91l6 3.38v-6.71L5 9.21v6.7m14 0v-6.7l-6 3.37v6.71l6-3.38z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">fixifiedpotvis</h3>
+                        <p class="project-description">Мод для Minecraft 1.21.11</p>
+                        <div class="project-tags">
+                            <span class="tag">Minecraft</span>
+                            <span class="tag">Java</span>
+                            <span class="tag">Forge</span>
+                        </div>
+                        <div class="project-links">
+                            <span class="btn btn-primary project-btn">Подробнее</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="modal" id="projectModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="modalTitle">Название проекта</h2>
+                    <button class="modal-close">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="modal-image-container">
+                        <div class="modal-image" id="modalImage">
+                            <svg width="200" height="200" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="modal-description">
+                        <h3>Описание</h3>
+                        <p id="modalDescription">Описание проекта...</p>
+                        <h3>Особенности</h3>
+                        <ul id="modalFeatures">
+                            <li>Остановка мобов</li>
+                            <li>Изменение сущностей</li>
+                            <li>Уникальные механики</li>
+                        </ul>
+                        <h3>Версия</h3>
+                        <p id="modalVersion">1.21.11</p>
+                        <h3>Краткая информация</h3>
+                        <p id="modalInfo">Дополнительная информация о моде...</p>
+                    </div>
+                    <div class="spiders-container">
+                        <div class="spider spider-1">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 3C10.9 3 10 3.9 10 5V8H7C5.9 8 5 8.9 5 10V13H2C0.9 13 0 13.9 0 15S0.9 17 2 17H5V20C5 21.1 5.9 22 7 22H11C12.1 22 13 21.1 13 20V17H17C18.1 17 19 16.1 19 15S18.1 13 17 13H14V10C14 8.9 13.1 8 12 8V5C12 3.9 11.1 3 12 3Z"/>
+                            </svg>
+                        </div>
+                        <div class="spider spider-2">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 3C10.9 3 10 3.9 10 5V8H7C5.9 8 5 8.9 5 10V13H2C0.9 13 0 13.9 0 15S0.9 17 2 17H5V20C5 21.1 5.9 22 7 22H11C12.1 22 13 21.1 13 20V17H17C18.1 17 19 16.1 19 15S18.1 13 17 13H14V10C14 8.9 13.1 8 12 8V5C12 3.9 11.1 3 12 3Z"/>
+                            </svg>
+                        </div>
+                        <div class="spider spider-3">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 3C10.9 3 10 3.9 10 5V8H7C5.9 8 5 8.9 5 10V13H2C0.9 13 0 13.9 0 15S0.9 17 2 17H5V20C5 21.1 5.9 22 7 22H11C12.1 22 13 21.1 13 20V17H17C18.1 17 19 16.1 19 15S18.1 13 17 13H14V10C14 8.9 13.1 8 12 8V5C12 3.9 11.1 3 12 3Z"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-primary modal-close-btn">Закрыть</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+
+        <footer class="footer">
+            <p>© 2026 FIXIFIED. Все права защищены.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
